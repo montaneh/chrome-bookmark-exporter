@@ -1,0 +1,5 @@
+.DS_Store
+node_modules/
+*.zip
+chrome-bookmarks-*.html
+chrome-bookmarks-*.md
