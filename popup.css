@@ -16,7 +16,6 @@
 
 body {
   width: 380px;
-  min-height: 500px;
   margin: 0;
   color: var(--ink);
   background:
@@ -40,12 +39,36 @@ input {
   gap: 15px;
 }
 
-.eyebrow {
-  margin: 0 0 3px;
+.hero-copy {
+  flex: 1;
+}
+
+.title-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 6px;
+}
+
+#language {
+  padding: 5px 9px;
+  border: 1px solid rgba(25, 95, 67, 0.25);
+  border-radius: 8px;
+  background: rgba(255, 255, 255, 0.75);
   color: var(--green);
-  font-size: 10px;
-  font-weight: 750;
-  letter-spacing: 0.14em;
+  font-size: 12px;
+  font-weight: 600;
+  white-space: nowrap;
+  cursor: pointer;
+}
+
+#language:hover {
+  background: var(--green-soft);
+}
+
+html:lang(en) h1 {
+  font-size: 19px;
+  letter-spacing: -0.02em;
 }
 
 h1 {
@@ -77,6 +100,7 @@ h1 {
 
 .metric {
   display: flex;
+  flex-wrap: wrap;
   align-items: baseline;
   gap: 5px;
   min-width: 112px;
@@ -163,7 +187,7 @@ body[data-ready="true"] .ready-dot {
   transform: translateY(0);
 }
 
-.export-button:focus-visible {
+button:focus-visible {
   outline: 3px solid rgba(233, 185, 73, 0.58);
   outline-offset: 2px;
 }

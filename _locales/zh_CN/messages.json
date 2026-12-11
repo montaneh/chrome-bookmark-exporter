@@ -1,0 +1,11 @@
+{
+  "name": {
+    "message": "书签打包器"
+  },
+  "description": {
+    "message": "将 Chrome 书签导出为 HTML 或 Markdown，保留目录和可点击链接。 Export Chrome bookmarks to HTML or Markdown with folders and clickable links."
+  },
+  "actionTitle": {
+    "message": "导出 Chrome 书签"
+  }
+}

@@ -1,0 +1,52 @@
+// Chrome localizes the manifest. The popup also lets users choose a language
+// without changing Chrome's display language.
+export const messages = {
+  zh: {
+    locale: "zh-CN",
+    name: "书签打包器",
+    subtitle: "导出全部书签，保留文件夹层级和链接。",
+    overview: "书签概览",
+    bookmarks: () => "条书签",
+    folders: () => "个文件夹",
+    format: "选择导出格式",
+    htmlTitle: "浏览器书签文件",
+    htmlHelp: "可直接打开，也可重新导入 Chrome",
+    markdownTitle: "Markdown 链接清单",
+    markdownHelp: "适合整理到 Notion 或 Obsidian",
+    privacy: "所有书签均在本机处理，不会上传",
+    loading: "正在读取书签…",
+    ready: "点击一种格式，再选择保存位置。",
+    readingFailed: "无法读取书签，请重新打开扩展。",
+    preparing: format => `正在生成 ${format} 文件…`,
+    downloading: format => `已开始下载 ${format} 文件。`,
+    exportFailed: "导出未完成，请重试。",
+    documentTitle: "Chrome 书签",
+    exported: "导出于",
+    emptyFolder: "空文件夹",
+    untitledFolder: "未命名文件夹"
+  },
+  en: {
+    locale: "en",
+    name: "Bookmark Exporter",
+    subtitle: "Save all bookmarks with folders and links.",
+    overview: "Bookmark overview",
+    bookmarks: count => count === 1 ? "bookmark" : "bookmarks",
+    folders: count => count === 1 ? "folder" : "folders",
+    format: "Choose an export format",
+    htmlTitle: "Browser bookmarks",
+    htmlHelp: "Open in a browser or import into Chrome",
+    markdownTitle: "Markdown link list",
+    markdownHelp: "For notes in Notion or Obsidian",
+    privacy: "Bookmarks stay on this device.",
+    loading: "Reading bookmarks…",
+    ready: "Choose a format, then select where to save.",
+    readingFailed: "Could not read bookmarks. Reopen the extension.",
+    preparing: format => `Preparing your ${format} file…`,
+    downloading: format => `Your ${format} download has started.`,
+    exportFailed: "Export did not finish. Please try again.",
+    documentTitle: "Chrome Bookmarks",
+    exported: "Exported on",
+    emptyFolder: "Empty folder",
+    untitledFolder: "Untitled folder"
+  }
+};

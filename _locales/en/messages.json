@@ -1,0 +1,11 @@
+{
+  "name": {
+    "message": "Chrome Bookmark Exporter"
+  },
+  "description": {
+    "message": "Export Chrome bookmarks to HTML or Markdown with folders and clickable links. 将 Chrome 书签导出为 HTML 或 Markdown，保留目录和可点击链接。"
+  },
+  "actionTitle": {
+    "message": "Export Chrome bookmarks"
+  }
+}

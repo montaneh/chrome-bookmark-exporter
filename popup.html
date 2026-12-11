@@ -1,45 +1,47 @@
 <!doctype html>
-<html lang="zh-CN">
+<html lang="en">
   <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <title>书签打包器</title>
+    <title data-i18n="name"></title>
     <link rel="stylesheet" href="popup.css">
   </head>
   <body>
     <main class="panel">
       <header class="hero">
         <img src="icons/book-128.png" width="64" height="64" alt="">
-        <div>
-          <p class="eyebrow">CHROME BOOKMARKS</p>
-          <h1>书签打包器</h1>
-          <p class="subtitle">文件夹、标题和链接，一个都不少。</p>
+        <div class="hero-copy">
+          <div class="title-row">
+            <h1 data-i18n="name"></h1>
+            <button type="button" id="language"></button>
+          </div>
+          <p class="subtitle" data-i18n="subtitle"></p>
         </div>
       </header>
 
-      <section class="snapshot" aria-label="书签概览">
+      <section class="snapshot">
         <div class="metric">
           <span id="bookmark-count" class="metric-value">—</span>
-          <span class="metric-label">条书签</span>
+          <span class="metric-label" id="bookmark-label"></span>
         </div>
         <div class="divider" aria-hidden="true"></div>
         <div class="metric">
           <span id="folder-count" class="metric-value">—</span>
-          <span class="metric-label">个文件夹</span>
+          <span class="metric-label" id="folder-label"></span>
         </div>
       </section>
 
       <section class="actions" aria-labelledby="export-title">
         <div class="section-heading">
-          <h2 id="export-title">选择导出格式</h2>
+          <h2 id="export-title" data-i18n="format"></h2>
           <span class="ready-dot" aria-hidden="true"></span>
         </div>
 
         <button id="export-html" class="export-button export-button--primary" type="button" disabled>
           <span class="format-badge">HTML</span>
           <span class="button-copy">
-            <strong>浏览器通用格式</strong>
-            <small>可直接打开，也可重新导入 Chrome</small>
+            <strong data-i18n="htmlTitle"></strong>
+            <small data-i18n="htmlHelp"></small>
           </span>
           <span class="arrow" aria-hidden="true">↗</span>
         </button>
@@ -47,21 +49,21 @@
         <button id="export-markdown" class="export-button" type="button" disabled>
           <span class="format-badge format-badge--muted">MD</span>
           <span class="button-copy">
-            <strong>Markdown 链接清单</strong>
-            <small>适合 Notion、Obsidian 和文本笔记</small>
+            <strong data-i18n="markdownTitle"></strong>
+            <small data-i18n="markdownHelp"></small>
           </span>
           <span class="arrow" aria-hidden="true">↗</span>
         </button>
       </section>
 
-      <p id="status" class="status" role="status" aria-live="polite">正在读取本机书签…</p>
+      <p id="status" class="status" role="status" aria-live="polite"></p>
 
       <footer>
         <svg viewBox="0 0 24 24" aria-hidden="true">
           <path d="M12 3 5.5 5.8v4.4c0 4.6 2.8 8.8 6.5 10.3 3.7-1.5 6.5-5.7 6.5-10.3V5.8L12 3Z" />
           <path d="m9.3 11.8 1.8 1.8 3.7-4" />
         </svg>
-        <span>所有处理均在本机完成，不上传任何数据</span>
+        <span data-i18n="privacy"></span>
       </footer>
     </main>
 
