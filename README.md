@@ -2,7 +2,9 @@
 
 # 书签打包器 · Chrome Bookmark Exporter
 
-[中文](#中文) · [English](#english) · [下载最新版 / Latest release](https://github.com/montaneh/chrome-bookmark-exporter/releases/latest) · [MIT](LICENSE)
+[产品介绍](https://montaneh.github.io/chrome-bookmark-exporter/) · [Product website](https://montaneh.github.io/chrome-bookmark-exporter/en/) · [下载最新版 / Latest release](https://github.com/montaneh/chrome-bookmark-exporter/releases/latest) · [MIT](LICENSE)
+
+[中文文档](#中文) · [English documentation](#english)
 
 把 Chrome 书签保存为 HTML 或 Markdown，保留文件夹层级、顺序、标题和可点击链接。所有书签都在本机处理。
 
